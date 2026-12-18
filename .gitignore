@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+Logs/
+node_modules/
+dist/
+.env
