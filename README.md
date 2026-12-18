@@ -1,4 +1,4 @@
-# SiteBakım — Apartman ve Site Arıza & Bakım Takip Sistemi
+# Apartman ve Site Arıza & Bakım Takip Sistemi
 
 Site sakinlerinin daire içi veya ortak alanlardaki arızaları bildirdiği, site yönetiminin süreci takip edip güncellediği ve tarafların SignalR üzerinden anlık haberleştiği Full-Stack Web API projesidir.
 
